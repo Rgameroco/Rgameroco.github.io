@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricardo Gamero · Senior Data Engineer (AWS · Python · Fintech)</title>
+<meta name="description" content="Data Engineer con más de 7 años construyendo pipelines de datos y servicios cloud en AWS para fintech y banca.">
+<meta property="og:title" content="Ricardo Gamero · Senior Data Engineer">
+<meta property="og:description" content="Pipelines de datos en AWS para fintech y banca: dbt, Glue, Step Functions, Redshift, Athena.">
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f5f7fa; --text: #1b1f24; --muted: #5a6472;
+    --accent: #0b5cad; --accent-soft: #e6f0fa; --border: #dde3ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1419; --surface: #171d24; --text: #e6e9ed; --muted: #9aa5b1;
+      --accent: #5aa9f0; --accent-soft: #16283b; --border: #26303b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+  nav { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--border); z-index: 5; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .brand { font-weight: 700; text-decoration: none; color: var(--text); }
+  nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; font-size: 15px; }
+  nav ul a { text-decoration: none; color: var(--muted); }
+  nav ul a:hover { color: var(--accent); }
+  header.hero { padding: 64px 0 40px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 10px; }
+  .hero .role { font-size: 20px; color: var(--accent); font-weight: 600; margin: 0 0 18px; }
+  .hero p.lead { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 0 26px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid var(--accent); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { color: var(--accent); background: transparent; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin: 38px 0 10px; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .stat b { display: block; font-size: 26px; color: var(--accent); }
+  .stat span { color: var(--muted); font-size: 14px; }
+  section { padding: 34px 0; border-top: 1px solid var(--border); }
+  h2 { font-size: 24px; margin: 0 0 18px; }
+  .job { margin-bottom: 26px; }
+  .job h3 { margin: 0; font-size: 18px; }
+  .job .meta { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .job ul { margin: 0; padding-left: 20px; }
+  .job li { margin-bottom: 4px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: #fff4d6; color: #7a5200; margin-left: 6px; vertical-align: middle; }
+  @media (prefers-color-scheme: dark) { .badge { background: #3a2e10; color: #f2c66d; } }
+  footer { padding: 34px 0 50px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  @media (max-width: 640px) { nav ul { display: none; } header.hero { padding-top: 40px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Ricardo Gamero</a>
+    <ul>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <h1>Ricardo Alberto Gamero Coronado</h1>
+    <p class="role">Senior Data Engineer · AWS · Python · Fintech &amp; Banca</p>
+    <p class="lead">Construyo pipelines de datos y plataformas lakehouse en AWS para fintech y banca: procesos batch y orientados a eventos, modelos dbt y reporting regulatorio. Trabajo 100% remoto desde Arequipa, Perú (UTC-5).</p>
+    <div class="buttons">
+      <a class="btn primary" href="assets/CV_Ricardo_Gamero_ES.pdf" download>Descargar CV (ES)</a>
+      <a class="btn ghost" href="assets/CV_Ricardo_Gamero_EN.pdf" download>Resume (EN)</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/ricardo-alberto-gamero-coronado-294154168" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Rgameroco" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>7+ años</b><span>en datos y backend sobre AWS</span></div>
+      <div class="stat"><b>~40,000</b><span>créditos en la cartera que soportan mis pipelines</span></div>
+      <div class="stat"><b>~7–8x</b><span>más rápida una ingesta histórica rediseñada</span></div>
+      <div class="stat"><b>3 países</b><span>equipos remotos en Colombia, Chile y Perú</span></div>
+    </div>
+  </header>
+
+  <section id="experiencia">
+    <h2>Experiencia</h2>
+
+    <div class="job">
+      <h3>Data Engineer / Backend Engineer · Bold</h3>
+      <div class="meta">Fintech · Colombia (remoto) · 07/2022 – actualidad</div>
+      <ul>
+        <li>Pipelines y servicios para el dominio de créditos: cartera de ~40,000 créditos desembolsados por millones de USD.</li>
+        <li>Parte del equipo que construyó desde cero la plataforma de emisión y operación de tarjetas de débito.</li>
+        <li>Flujos orientados a eventos (Lambda, SQS/SNS, Step Functions, DynamoDB, S3) que reemplazan procesos batch largos.</li>
+        <li>Modelos dbt sobre el lakehouse (Athena, Redshift) para reporting regulatorio, operativo y analítico.</li>
+        <li>Infraestructura como código con AWS CDK y entornos estandarizados con Dev Containers.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Tech Lead / Data Engineer · Credigob – Willay</h3>
+      <div class="meta">Fintech de créditos a proveedores del Estado · Lima, Perú · 12/2019 – 07/2022</div>
+      <ul>
+        <li>Liderazgo técnico de un equipo de hasta 3 ingenieros.</li>
+        <li>Plataforma de extracción de datos públicos de contrataciones del Estado que alimenta decisiones de crédito.</li>
+        <li>Rediseño de la ingesta: una carga histórica de 2 meses pasó de varios días a menos de 6 horas.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Data Engineer (Consultoría) · Arkhotech</h3>
+      <div class="meta">Chile (remoto) · Cliente: Parque Arauco · 10/2020 – 03/2022</div>
+      <ul>
+        <li>Pipelines de ingesta al lakehouse para el equipo de Data Science.</li>
+        <li>Orquestación con Glue y Step Functions; gobierno de datos con Lake Formation.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Experiencia previa</h3>
+      <div class="meta">Java Backend Engineer · Experis Perú (2020) · Python Backend Developer · Connecttix (2019)</div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Pipeline de contrataciones públicas del Perú <span class="badge">En desarrollo</span></h3>
+        <p>Pipeline de punta a punta sobre datos abiertos de contrataciones del Estado: ingesta en Python, lakehouse en S3 (bronze/silver/gold), transformaciones con PySpark y dbt, consultas en Athena y orquestación con Airflow.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">S3</span><span class="tag">Glue</span><span class="tag">dbt</span><span class="tag">Athena</span><span class="tag">Airflow</span><span class="tag">CDK</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/Rgameroco/peru-procurement-data-pipeline" target="_blank" rel="noopener">Ver repositorio →</a></p>
+      </div>
+      <div class="card">
+        <h3>Auditoría de seguridad · MINSA</h3>
+        <p>Auditoría de una aplicación del Ministerio de Salud del Perú antes de su lanzamiento: detección de vulnerabilidades y mejoras de seguridad y procesos.</p>
+        <div class="tags"><span class="tag">Seguridad</span><span class="tag">Sector público</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <h2>Stack</h2>
+    <div class="grid2">
+      <div class="card"><h3>Data Engineering</h3><div class="tags"><span class="tag">dbt</span><span class="tag">AWS Glue</span><span class="tag">EMR</span><span class="tag">PySpark</span><span class="tag">Athena</span><span class="tag">Redshift</span><span class="tag">Lake Formation</span><span class="tag">Step Functions</span></div></div>
+      <div class="card"><h3>AWS</h3><div class="tags"><span class="tag">Lambda</span><span class="tag">S3</span><span class="tag">SQS/SNS</span><span class="tag">DynamoDB</span><span class="tag">RDS</span><span class="tag">API Gateway</span><span class="tag">IAM</span><span class="tag">VPC</span><span class="tag">CloudWatch</span></div></div>
+      <div class="card"><h3>Lenguajes y bases de datos</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">PostgreSQL</span><span class="tag">Oracle</span><span class="tag">DynamoDB</span></div></div>
+      <div class="card"><h3>Infra y DevOps</h3><div class="tags"><span class="tag">AWS CDK</span><span class="tag">Docker</span><span class="tag">Dev Containers</span><span class="tag">Kubernetes/Helm</span><span class="tag">GitHub Actions</span></div></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Buscas un Data Engineer para tu equipo? Escríbeme a <a href="mailto:rgameroco@gmail.com">rgameroco@gmail.com</a> o por <a href="https://www.linkedin.com/in/ricardo-alberto-gamero-coronado-294154168" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    <p style="color:var(--muted)">Español nativo · Inglés técnico (lectura fluida) · Bachiller en Ingeniería de Software, Universidad La Salle</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ricardo Gamero · Arequipa, Perú</div>
+</footer>
+
+</body>
+</html>
