@@ -148,6 +148,30 @@
         <p style="margin-top:10px"><a href="https://github.com/Rgameroco/peru-procurement-data-pipeline" target="_blank" rel="noopener">Ver repositorio →</a></p>
       </div>
       <div class="card">
+        <h3>Detección de fraude en tiempo real</h3>
+        <p>Streaming de transacciones de tarjetas: reglas de velocidad, montos atípicos y cambio de país, métricas por minuto e idempotencia por transacción, con respuesta parcial de lotes y cola de mensajes fallidos.</p>
+        <div class="tags"><span class="tag">Kinesis</span><span class="tag">Lambda</span><span class="tag">DynamoDB</span><span class="tag">SNS</span><span class="tag">CDK</span><span class="tag">Python</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/Rgameroco/card-transactions-streaming" target="_blank" rel="noopener">Ver repositorio →</a></p>
+      </div>
+      <div class="card">
+        <h3>ETL serverless del tipo de cambio (BCRP)</h3>
+        <p>Ingesta diaria del tipo de cambio interbancario PEN/USD desde la API pública del BCRP, orquestada con Step Functions: validación, reintentos con backoff, alertas y particiones idempotentes en S3.</p>
+        <div class="tags"><span class="tag">Step Functions</span><span class="tag">Lambda</span><span class="tag">S3</span><span class="tag">Athena</span><span class="tag">EventBridge</span><span class="tag">CDK</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/Rgameroco/bcrp-exchange-rate-etl" target="_blank" rel="noopener">Ver repositorio →</a></p>
+      </div>
+      <div class="card">
+        <h3>Calidad de datos para el lakehouse</h3>
+        <p>Framework declarativo de checks en YAML sobre tablas Parquet (nulos, unicidad, integridad referencial, frescura), con reportes y una compuerta que bloquea la carga a gold si falla un control crítico.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Parquet</span><span class="tag">pyarrow</span><span class="tag">Airflow</span><span class="tag">Gobierno de datos</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/Rgameroco/lakehouse-data-quality" target="_blank" rel="noopener">Ver repositorio →</a></p>
+      </div>
+      <div class="card">
+        <h3>Extracción web concurrente y resiliente</h3>
+        <p>Scraper asíncrono con reintentos y jitter, límite de velocidad, robots.txt y checkpoints para reanudar sin volver a descargar. Benchmark reproducible: 6.4x más rápido con 8 workers.</p>
+        <div class="tags"><span class="tag">asyncio</span><span class="tag">httpx</span><span class="tag">SQLite</span><span class="tag">Parquet</span><span class="tag">Python</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/Rgameroco/resilient-web-scraper" target="_blank" rel="noopener">Ver repositorio →</a></p>
+      </div>
+      <div class="card">
         <h3>Auditoría de seguridad · MINSA</h3>
         <p>Auditoría de una aplicación del Ministerio de Salud del Perú antes de su lanzamiento: detección de vulnerabilidades y mejoras de seguridad y procesos.</p>
         <div class="tags"><span class="tag">Seguridad</span><span class="tag">Sector público</span></div>
